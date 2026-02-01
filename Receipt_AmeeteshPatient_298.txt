@@ -1,0 +1,25 @@
+=========================================
+       SMART HEALTH SYSTEM HOSPITAL      
+       ----------------------------      
+Date:       2025-11-28 11:50
+Receipt ID: #43372
+=========================================
+
+PATIENT DETAILS:
+Name:  Ameetesh Patient
+ID:    GP/2025/1128/8925
+
+APPOINTMENT DETAILS:
+Date:       2025-11-21
+Doctor:     Mahi Sharma
+Department: Orthopedic
+
+MEDICAL NOTES:
+- Diagnosis: Cardiac Lining Degrading. Possible Stroke
+- Rx: DOLO 650
+- HR: 82
+- BP: 140/92
+
+=========================================
+       Thank you for choosing SHS!       
+=========================================

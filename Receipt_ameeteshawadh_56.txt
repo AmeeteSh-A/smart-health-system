@@ -1,0 +1,22 @@
+=========================================
+       SMART HEALTH SYSTEM HOSPITAL      
+       ----------------------------      
+Date:       2025-11-27 14:24
+Receipt ID: #73138
+=========================================
+
+PATIENT DETAILS:
+Name:  ameetesh awadh
+ID:    GP/2025/1120/1
+
+APPOINTMENT DETAILS:
+Date:       2025-11-21
+Doctor:     doctor1
+Department: Cardiology
+
+MEDICAL NOTES:
+- Pending Checkup
+
+=========================================
+       Thank you for choosing SHS!       
+=========================================
